@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Dark window theme so WebView reports prefers-color-scheme: dark and lets sites use their own dark styles. -->
+    <style name="Theme._360NavBrowser" parent="android:Theme.Material.NoActionBar" />
+</resources>

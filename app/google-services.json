@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1085952157734",
+    "project_id": "nav-browser-aeaf6",
+    "storage_bucket": "nav-browser-aeaf6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085952157734:android:7d326403aa401e55a29ee7",
+        "android_client_info": {
+          "package_name": "com.ceexplorer.browser"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTyFwbgJ3x_DFNK1EYZ9WAInvXOl6Zzow"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
